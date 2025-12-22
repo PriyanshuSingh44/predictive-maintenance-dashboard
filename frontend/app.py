@@ -92,11 +92,12 @@ if st.sidebar.button("Predict RUL"):
         rul - degradation_rate * (cycles - engine_age),
         0
     )
-    fig, ax = plt.subplots()
+    fig, ax = plt.subplots(figsize=(6, 3))
     ax.plot(cycles, rul_curve, linewidth=2)
     ax.set_xlabel("Cycle")
     ax.set_ylabel("Remaining Useful Life")
     ax.set_title("Predicted RUL Degradation Curve")
+    ax.grid(True, alpha=0.3)
     st.pyplot(fig)
 
 # ---------------------------
