@@ -8,8 +8,6 @@
 An industry-aligned machine learning project that predicts the **Remaining Useful Life (RUL)** of a **turbofan aircraft engine** using sensor data.  
 The project demonstrates a clean separation between **model training**, **backend inference**, and **frontend visualization**, making it suitable for both learning and real-world deployment.
 
----
-
 ## 📌 Overview
 
 This project focuses on **predictive maintenance**, a critical application of machine learning in industrial and aviation systems.  
@@ -20,8 +18,6 @@ The project is designed to be:
 - Explainable
 - Industry-oriented
 
----
-
 ## ✅ Key Features
 
 🔍 **Sensor-Based Health Monitoring** – Learn from multi-sensor engine data  
@@ -30,8 +26,6 @@ The project is designed to be:
 📊 **Visualization Dashboard** – Interactive Streamlit UI with RUL trends  
 🚨 **Maintenance Alerts** – Warning & critical thresholds based on RUL  
 🏗️ **Clean Architecture** – Separated frontend, backend, and ML notebooks  
-
----
 
 ## 🧾 Dataset
 
@@ -46,8 +40,6 @@ The project uses the **NASA CMAPSS (Commercial Modular Aero-Propulsion System Si
 🎯 **Goal:**  
 Predict the **Remaining Useful Life (RUL)** of an engine in **operational cycles**.
 
----
-
 ## 🧠 Model Used
 
 We use **Support Vector Regression (SVR)** from scikit-learn.
@@ -61,8 +53,6 @@ The model is trained using:
 - StandardScaler (feature normalization)
 - RBF kernel SVR
 - Mean Absolute Error (MAE) and R² score for evaluation
-
----
 
 ## 🏗️ Project Architecture
 
@@ -95,8 +85,6 @@ predictive-maintenance-dashboard/
 └── README.md
 ```
 
----
-
 ## 🚀 Getting Started
 
 Follow the steps below to run the project locally.
@@ -111,8 +99,6 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
----
-
 ## 🧠 Train the Model (Optional)
 
 ```bash
@@ -123,28 +109,22 @@ This will generate:
 models/svr_cmapss.pkl
 ```
 
----
-
 ## ▶️ Run the Dashboard
 
 ```bash
 streamlit run frontend/app.py
 ```
 
----
-
 ## 📦 Docker Support
 
 This project is fully containerized using Docker, allowing it to run consistently across different environments without manual dependency setup.
 
----
 
 ### 🔧 Prerequisites
 
 - Docker installed on your system  
   👉 https://www.docker.com/products/docker-desktop/
 
----
 
 ### ▶️ Run Using Docker (Recommended)
 
@@ -163,9 +143,8 @@ http://localhost:8501
 ```
 The streamlit dashboard will start automatically.
 
----
 
-## 🛑 Stop the Container
+### 🛑 Stop the Container
 
 To stop the running container, press:
 ```text
@@ -176,15 +155,12 @@ Or stop it from another terminal:
 docker stop <container_id>
 ```
 
----
-
-## Why Docker?
+### Why Docker?
 
 - Eliminates environment setup issues
 - Ensures consistent runtime behavior across systems
 - Simplifies application sharing and deployment
 
----
 
 ## 
 📊 What the Dashboard Shows
@@ -194,7 +170,6 @@ docker stop <container_id>
 - Degradation curve (Cycle vs RUL)
 - User-friendly numeric input fields with valid ranges
 
----
 
 ## 👨‍💻 Author
 
