@@ -133,6 +133,59 @@ streamlit run frontend/app.py
 
 ---
 
+## 📦 Docker Support
+
+This project is fully containerized using Docker, allowing it to run consistently across different environments without manual dependency setup.
+
+---
+
+### 🔧 Prerequisites
+
+- Docker installed on your system  
+  👉 https://www.docker.com/products/docker-desktop/
+
+---
+
+### ▶️ Run Using Docker (Recommended)
+
+Pull the pre-built Docker image from Docker Hub:
+
+```bash
+docker pull priyanshu3303/pm-dashboard
+```
+Run this container:
+```bash
+docker run -p 8501:8501 priyanshu3303/pm-dashboard
+```
+Open your browser and visit:
+```text
+http://localhost:8501
+```
+The streamlit dashboard will start automatically.
+
+---
+
+## 🛑 Stop the Container
+
+To stop the running container, press:
+```text
+Ctrl+C
+```
+Or stop it from another terminal:
+```bash
+docker stop <container_id>
+```
+
+---
+
+## Why Docker?
+
+- Eliminates environment setup issues
+- Ensures consistent runtime behavior across systems
+- Simplifies application sharing and deployment
+
+---
+
 ## 
 📊 What the Dashboard Shows
 
@@ -146,4 +199,4 @@ streamlit run frontend/app.py
 ## 👨‍💻 Author
 
 **Priyanshu Singh**
-📧 Email: priyanshu3303@gmail.com
+  📧 Email: priyanshu3303@gmail.com
