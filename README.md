@@ -99,7 +99,7 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-## 🧠 Train the Model (Optional)
+### 🧠 Train the Model (Optional)
 
 ```bash
 jupyter notebook notebooks/cmapss_svr_training.ipynb
@@ -109,7 +109,7 @@ This will generate:
 models/svr_cmapss.pkl
 ```
 
-## ▶️ Run the Dashboard
+### ▶️ Run the Dashboard
 
 ```bash
 streamlit run frontend/app.py
